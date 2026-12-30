@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;color:#193b40;background:#fff6e6;font:17px/1.65 system-ui,sans-serif}header,footer,main{width:min(100% - 36px,970px);margin:auto}header,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{padding:22px 0}.brand{color:#8f2f40;font:bold 28px Georgia;text-decoration:none}.brand img{width:54px;border-radius:16px}a{color:#00665e;text-underline-offset:4px;font-weight:650}a:hover{color:#b13855}a:focus-visible{outline:4px solid #eb9621;outline-offset:5px}main{background:#fffefa;padding:clamp(18px,5vw,58px);border:1px solid #f5dfbf;border-radius:28px;box-shadow:0 12px 38px #63360d0c;overflow-wrap:anywhere}h1,h2{font-family:Georgia,serif;line-height:1.12;color:#8c2b47}h1{font-size:clamp(36px,6vw,58px);margin:5px 0 20px}h2{font-size:29px;margin-top:1.45em}.lead{font-size:1.23em;max-width:620px}.cover,.gallery img{width:100%;border-radius:18px;display:block}.tag{font-size:13px;letter-spacing:.12em;font-weight:800;margin:26px 0 10px;color:#96611f}.cta,.secondary{display:inline-block;text-decoration:none;margin:4px 8px 6px 0;padding:11px 20px;border-radius:30px}.cta,.cta:hover{background:#00665e;color:white;box-shadow:0 4px #00433d}.secondary{background:#ffebc1}.grid,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}article{background:#fff2df;padding:18px;border-radius:16px}article p{margin-bottom:0}footer{padding:34px 0 55px;font-size:14px}footer nav{justify-content:flex-start}address{font-style:normal}code{font-size:.9em}@media(max-width:650px){.grid{grid-template-columns:1fr}.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.gallery a{flex:0 0 72%;scroll-snap-align:start}header nav{font-size:15px}body{font-size:16px}}
+.cover,.gallery img{height:auto}
+#play{scroll-margin-top:20px}
+.gallery a{display:block;min-width:0;border-radius:18px}
+.cta:hover{background:#004f49}
+footer a,header nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:650px){
+ header{gap:6px;padding:14px 0}
+ header nav{width:100%;gap:8px}
+ footer nav{gap:4px 18px}
+ .gallery{padding:8px;scroll-padding:8px}
+ .cta,.secondary{padding:11px 15px}
+}
